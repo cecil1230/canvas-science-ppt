@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Canvas Science · 科学课程</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;700&family=IBM+Plex+Mono:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  html,body{width:100%;height:100%;overflow:hidden;background:#1f1a14;color:#f0e6d2;font-family:"Noto Sans SC",sans-serif;-webkit-font-smoothing:antialiased}
+  #deck{position:fixed;inset:0;display:flex;flex-wrap:nowrap;transition:transform .8s cubic-bezier(.77,0,.175,1);will-change:transform}
+  .slide{width:100vw;height:100vh;flex:0 0 100vw;display:flex;flex-direction:column;position:relative}
+  .slide .img-wrap{flex:1;display:flex;align-items:center;justify-content:center;padding:2vh 2vw;overflow:hidden}
+  .slide .img-wrap img{max-width:100%;max-height:100%;object-fit:contain;display:block;border-radius:2px}
+  .chrome{position:absolute;top:0;left:0;right:0;display:flex;justify-content:space-between;padding:1.6vh 2.4vw;font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:.16em;text-transform:uppercase;opacity:.5;pointer-events:none;z-index:2}
+  .foot{position:absolute;bottom:0;left:0;right:0;padding:1.6vh 2.4vw;font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;opacity:.4;display:flex;justify-content:space-between;pointer-events:none;z-index:2}
+  #nav{position:fixed;left:50%;bottom:2.4vh;transform:translateX(-50%);z-index:30;display:flex;gap:6px;padding:6px 12px;border-radius:999px;background:rgba(0,0,0,.25);backdrop-filter:blur(8px)}
+  #nav .dot{width:6px;height:6px;border-radius:50%;background:rgba(255,255,255,.3);cursor:pointer;transition:all .3s ease;border:0;padding:0}
+  #nav .dot.active{background:rgba(255,255,255,.9);width:18px;border-radius:999px}
+  #hint{position:fixed;bottom:2.4vh;right:2.4vw;z-index:30;font-family:"IBM Plex Mono",monospace;font-size:9px;letter-spacing:.18em;text-transform:uppercase;opacity:.35;mix-blend-mode:difference;color:#aaa;pointer-events:none}
+
+  .slide.cover{background:#1f1a14;align-items:center;justify-content:center;text-align:center}
+  .slide.cover .title{font-size:clamp(2rem,6vw,5rem);font-weight:700;letter-spacing:.04em;line-height:1.2}
+  .slide.cover .sub{font-size:clamp(1rem,2vw,1.8rem);font-weight:300;opacity:.6;margin-top:2vh;letter-spacing:.1em}
+  .slide.cover .meta{margin-top:4vh;font-family:"IBM Plex Mono",monospace;font-size:clamp(.7rem,1vw,.9rem);opacity:.4;letter-spacing:.25em;text-transform:uppercase}
+</style>
+</head>
+<body>
+
+<div id="deck">
+
+<!-- Cover -->
+<section class="slide cover">
+  <div>
+    <div class="title">Canvas Science</div>
+    <div class="sub">科学课程 · 教学实录</div>
+    <div class="meta">在线课程截图 · 2026</div>
+  </div>
+  <div class="foot"><span></span><span>01 / 32</span></div>
+</section>
+
+<!-- Slide 2: 0.png -->
+<section class="slide">
+  <div class="chrome"><span>Canvas Science</span><span>02 / 32</span></div>
+  <div class="img-wrap"><img src="./0.png" alt=""></div>
+  <div class="foot"><span></span></div>
+</section>
+
+<!-- Slides 3-25: 1 (1).png through 1 (23).png -->
+<section class="slide">
+  <div class="chrome"><span>Canvas Science · 第一章</span><span>03 / 32</span></div>
+  <div class="img-wrap"><img src="./1 (1).png" alt=""></div>
+  <div class="foot"><span></span></div>
+</section>
+<section class="slide">
+  <div class="chrome"><span>Canvas Science · 第一章</span><span>04 / 32</span></div>
+  <div class="img-wrap"><img src="./1 (2).png" alt=""></div>
+  <div class="foot"><span></span></div>
+</section>
+<section class="slide">
+  <div class="chrome"><span>Canvas Science · 第一章</span><span>05 / 32</span></div>
+  <div class="img-wrap"><img src="./1 (3).png" alt=""></div>
+  <div class="foot"><span></span></div>
+</section>
+<section class="slide">
+  <div class="chrome"><span>Canvas Science · 第一章</span><span>06 / 32</span></div>
+  <div class="img-wrap"><img src="./1 (4).png" alt=""></div>
+  <div class="foot"><span></span></div>
+</section>
+<section class="slide">
+  <div class="chrome"><span>Canvas Science · 第一章</span><span>07 / 32</span></div>
+  <div class="img-wrap"><img src="./1 (5).png" alt=""></div>
+  <div class="foot"><span></span></div>
+</section>
+<section class="slide">
+  <div class="chrome"><span>Canvas Science · 第一章</span><span>08 / 32</span></div>
+  <div class="img-wrap"><img src="./1 (6).png" alt=""></div>
+  <div class="foot"><span></span></div>
+</section>
+<section class="slide">
+  <div class="chrome"><span>Canvas Science · 第一章</span><span>09 / 32</span></div>
+  <div class="img-wrap"><img src="./1 (7).png" alt=""></div>
+  <div class="foot"><span></span></div>
+</section>
+<section class="slide">
+  <div class="chrome"><span>Canvas Science · 第一章</span><span>10 / 32</span></div>
+  <div class="img-wrap"><img src="./1 (8).png" alt=""></div>
+  <div class="foot"><span></span></div>
+</section>
+<section class="slide">
+  <div class="chrome"><span>Canvas Science · 第一章</span><span>11 / 32</span></div>
+  <div class="img-wrap"><img src="./1 (9).png" alt=""></div>
+  <div class="foot"><span></span></div>
+</section>
+<section class="slide">
+  <div class="chrome"><span>Canvas Science · 第一章</span><span>12 / 32</span></div>
+  <div class="img-wrap"><img src="./1 (10).png" alt=""></div>
+  <div class="foot"><span></span></div>
+</section>
+<section class="slide">
+  <div class="chrome"><span>Canvas Science · 第一章</span><span>13 / 32</span></div>
+  <div class="img-wrap"><img src="./1 (11).png" alt=""></div>
+  <div class="foot"><span></span></div>
+</section>
+<section class="slide">
+  <div class="chrome"><span>Canvas Science · 第一章</span><span>14 / 32</span></div>
+  <div class="img-wrap"><img src="./1 (12).png" alt=""></div>
+  <div class="foot"><span></span></div>
+</section>
+<section class="slide">
+  <div class="chrome"><span>Canvas Science · 第一章</span><span>15 / 32</span></div>
+  <div class="img-wrap"><img src="./1 (13).png" alt=""></div>
+  <div class="foot"><span></span></div>
+</section>
+<section class="slide">
+  <div class="chrome"><span>Canvas Science · 第一章</span><span>16 / 32</span></div>
+  <div class="img-wrap"><img src="./1 (14).png" alt=""></div>
+  <div class="foot"><span></span></div>
+</section>
+<section class="slide">
+  <div class="chrome"><span>Canvas Science · 第一章</span><span>17 / 32</span></div>
+  <div class="img-wrap"><img src="./1 (15).png" alt=""></div>
+  <div class="foot"><span></span></div>
+</section>
+<section class="slide">
+  <div class="chrome"><span>Canvas Science · 第一章</span><span>18 / 32</span></div>
+  <div class="img-wrap"><img src="./1 (16).png" alt=""></div>
+  <div class="foot"><span></span></div>
+</section>
+<section class="slide">
+  <div class="chrome"><span>Canvas Science · 第一章</span><span>19 / 32</span></div>
+  <div class="img-wrap"><img src="./1 (17).png" alt=""></div>
+  <div class="foot"><span></span></div>
+</section>
+<section class="slide">
+  <div class="chrome"><span>Canvas Science · 第一章</span><span>20 / 32</span></div>
+  <div class="img-wrap"><img src="./1 (18).png" alt=""></div>
+  <div class="foot"><span></span></div>
+</section>
+<section class="slide">
+  <div class="chrome"><span>Canvas Science · 第一章</span><span>21 / 32</span></div>
+  <div class="img-wrap"><img src="./1 (19).png" alt=""></div>
+  <div class="foot"><span></span></div>
+</section>
+<section class="slide">
+  <div class="chrome"><span>Canvas Science · 第一章</span><span>22 / 32</span></div>
+  <div class="img-wrap"><img src="./1 (20).png" alt=""></div>
+  <div class="foot"><span></span></div>
+</section>
+<section class="slide">
+  <div class="chrome"><span>Canvas Science · 第一章</span><span>23 / 32</span></div>
+  <div class="img-wrap"><img src="./1 (21).png" alt=""></div>
+  <div class="foot"><span></span></div>
+</section>
+<section class="slide">
+  <div class="chrome"><span>Canvas Science · 第一章</span><span>24 / 32</span></div>
+  <div class="img-wrap"><img src="./1 (22).png" alt=""></div>
+  <div class="foot"><span></span></div>
+</section>
+<section class="slide">
+  <div class="chrome"><span>Canvas Science · 第一章</span><span>25 / 32</span></div>
+  <div class="img-wrap"><img src="./1 (23).png" alt=""></div>
+  <div class="foot"><span></span></div>
+</section>
+
+<!-- Slide 26: 2 (2).png -->
+<section class="slide">
+  <div class="chrome"><span>Canvas Science · 第二章</span><span>26 / 32</span></div>
+  <div class="img-wrap"><img src="./2 (2).png" alt=""></div>
+  <div class="foot"><span></span></div>
+</section>
+
+<!-- Slides 27-31: 3.png through 7.png -->
+<section class="slide">
+  <div class="chrome"><span>Canvas Science · 第三章</span><span>27 / 32</span></div>
+  <div class="img-wrap"><img src="./3.png" alt=""></div>
+  <div class="foot"><span></span></div>
+</section>
+<section class="slide">
+  <div class="chrome"><span>Canvas Science · 第四章</span><span>28 / 32</span></div>
+  <div class="img-wrap"><img src="./4.png" alt=""></div>
+  <div class="foot"><span></span></div>
+</section>
+<section class="slide">
+  <div class="chrome"><span>Canvas Science · 第五章</span><span>29 / 32</span></div>
+  <div class="img-wrap"><img src="./5.png" alt=""></div>
+  <div class="foot"><span></span></div>
+</section>
+<section class="slide">
+  <div class="chrome"><span>Canvas Science · 第六章</span><span>30 / 32</span></div>
+  <div class="img-wrap"><img src="./6.png" alt=""></div>
+  <div class="foot"><span></span></div>
+</section>
+<section class="slide">
+  <div class="chrome"><span>Canvas Science · 第七章</span><span>31 / 32</span></div>
+  <div class="img-wrap"><img src="./7.png" alt=""></div>
+  <div class="foot"><span></span></div>
+</section>
+
+<!-- Slide 32: 8.png -->
+<section class="slide">
+  <div class="chrome"><span>Canvas Science · 第八章</span><span>32 / 32</span></div>
+  <div class="img-wrap"><img src="./8.png" alt=""></div>
+  <div class="foot"><span></span></div>
+</section>
+
+</div>
+
+<div id="nav"></div>
+<div id="hint">← → 翻页 · ESC 索引</div>
+
+<script>
+const deck=document.getElementById('deck');
+const slides=deck.querySelectorAll('.slide');
+const nav=document.getElementById('nav');
+let idx=0,total=slides.length,lock=false;
+
+deck.style.width=(total*100)+'vw';
+
+slides.forEach((s,i)=>{
+  const b=document.createElement('button');
+  b.className='dot';b.dataset.i=i;
+  b.onclick=()=>go(i);
+  nav.appendChild(b);
+});
+
+function go(n){
+  if(lock)return;
+  idx=Math.max(0,Math.min(total-1,n));
+  deck.style.transform=`translateX(${-idx*100}vw)`;
+  nav.querySelectorAll('.dot').forEach((d,i)=>d.classList.toggle('active',i===idx));
+  lock=true;setTimeout(()=>lock=false,600);
+}
+
+const ov=document.createElement('div');
+ov.style.cssText='position:fixed;inset:0;z-index:100;background:rgba(31,26,20,.95);backdrop-filter:blur(12px);display:none;overflow-y:auto;padding:4vh 4vw';
+document.body.appendChild(ov);
+
+function buildOverview(){
+  ov.innerHTML='<div style="display:grid;grid-template-columns:repeat(6,1fr);gap:1.6vh 1.2vw;max-width:92vw;margin:0 auto">';
+  slides.forEach((s,i)=>{
+    const card=document.createElement('div');
+    card.style.cssText='cursor:pointer;border-radius:4px;overflow:hidden;border:1.5px solid '+(i===idx?'rgba(240,230,210,.7)':'rgba(240,230,210,.12)')+';transition:border-color .2s';
+    const wrap=document.createElement('div');
+    wrap.style.cssText='width:100%;aspect-ratio:16/9;overflow:hidden;position:relative;background:#1f1a14';
+    const clone=s.cloneNode(true);
+    clone.style.cssText='width:100vw;height:100vh;transform:scale('+(1/6.2)+');transform-origin:top left;position:absolute;top:0;left:0';
+    wrap.appendChild(clone);
+    const label=document.createElement('div');
+    label.style.cssText='padding:4px 8px;font-family:"IBM Plex Mono",monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#f0e6d2;opacity:.6';
+    label.textContent=(i+1)+' / '+total;
+    card.appendChild(wrap);
+    card.appendChild(label);
+    card.onclick=()=>{toggleOverview();go(i)};
+    ov.querySelector('div').appendChild(card);
+  });
+}
+
+function toggleOverview(){
+  const on=ov.style.display!=='block';
+  if(on){buildOverview();ov.style.display='block';}else{ov.style.display='none';}
+}
+
+addEventListener('keydown',e=>{
+  if(e.key==='Escape'){e.preventDefault();toggleOverview();return;}
+  if(ov.style.display==='block')return;
+  if(e.key==='ArrowRight'||e.key==='PageDown'||e.key===' ')go(idx+1);
+  if(e.key==='ArrowLeft'||e.key==='PageUp')go(idx-1);
+  if(e.key==='Home')go(0);
+  if(e.key==='End')go(total-1);
+});
+
+let wheelAcc=0, wheelTO=null;
+addEventListener('wheel',e=>{
+  wheelAcc+=e.deltaY+e.deltaX;
+  if(Math.abs(wheelAcc)>50){go(idx+(wheelAcc>0?1:-1));wheelAcc=0}
+  clearTimeout(wheelTO);wheelTO=setTimeout(()=>wheelAcc=0,150);
+},{passive:true});
+
+let tx=0;
+addEventListener('touchstart',e=>{tx=e.touches[0].clientX},{passive:true});
+addEventListener('touchend',e=>{
+  const dx=e.changedTouches[0].clientX-tx;
+  if(Math.abs(dx)>50)go(idx+(dx<0?1:-1));
+},{passive:true});
+
+go(0);
+</script>
+</body>
+</html>
